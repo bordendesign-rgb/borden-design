@@ -4,12 +4,26 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Borden Design | Portfolio</title>
+    <meta name="description" content="Explore Borden Design's featured web builds, Zoho CRM and branding work, and Android carrier SIM unlocking solutions.">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://bordendesign.net/portfolio.html">
+
     <meta property="og:title" content="Borden Design | Portfolio">
     <meta property="og:description" content="A collection of custom web builds and business workflow solutions engineered for high performance.">
     <meta property="og:image" content="https://bordendesign.net/borden-logo.png">
-    <meta property="og:url" content="https://bordendesign.net/services.html">
+    <meta property="og:url" content="https://bordendesign.net/portfolio.html">
     <meta property="og:type" content="website">
     <meta name="twitter:card" content="summary_large_image">
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "CollectionPage",
+      "name": "Borden Design Portfolio",
+      "url": "https://bordendesign.net/portfolio.html",
+      "description": "Custom web builds, Zoho CRM workflows, branding, and Android carrier SIM unlocking solutions by Borden Design."
+    }
+    </script>
 
     <link rel="icon" type="image/png" href="borden-logo.png">
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
@@ -75,13 +89,13 @@
 
         .page-header { text-align: center; width: 100%; margin-bottom: 20px; }
         .page-title { font-family: 'Playfair Display', serif; font-size: 3rem; font-weight: 700; color: var(--borden-platinum); margin-bottom: 16px; }
-        .page-title span { background: var(--gradient-accent); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+        .page-title span { background: var(--gradient-accent); background-clip: text; -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
         .page-subtitle { font-size: 1.1rem; color: var(--borden-text-muted); max-width: 600px; margin: 0 auto; }
 
         /* Case Studies Grid Layout */
         .portfolio-grid {
             display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr));
             gap: 40px;
             width: 100%;
         }
@@ -232,11 +246,28 @@
                 </div>
                 <a href="contact.html" class="project-link">Inquire About This Service <span>→</span></a>
             </div>
+
+            <div class="project-card">
+                <div class="project-image-wrapper">
+                    <img src="stock-android-1.jpg" alt="Android SIM Unlocking">
+                </div>
+                <div class="project-meta">
+                    <span class="project-tag">Mobile Solutions</span>
+                    <h2>Android SIM Unlocking</h2>
+                    <p class="project-description">Professional carrier SIM unlocking for supported Android smartphones. Free your device from network locks for local or international SIM compatibility.</p>
+                    <div class="tech-stack">
+                        <span class="tech-tag">Carrier Unlock</span>
+                        <span class="tech-tag">Android Devices</span>
+                        <span class="tech-tag">Fast Turnaround</span>
+                    </div>
+                </div>
+                <a href="contact.html" class="project-link">Inquire About This Service <span>→</span></a>
+            </div>
         </section>
     </main>
 
     <footer>
-        <p>&copy; 2026 Borden Design. All Rights Reserved.</p>
+        <p>© 2026 Borden Design. All Rights Reserved.</p>
     </footer>
 
 </body>
